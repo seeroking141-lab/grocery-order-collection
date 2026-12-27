@@ -1,0 +1,37 @@
+:root{--card:#fff;--ink:#111318;--line:#eceef2;--accent:#ff4d2e;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);background:#fff;color-scheme:light}
+*{box-sizing:border-box;margin:0}
+html,body{height:100%}
+body{font:500 15px "Baloo 2",system-ui,sans-serif;color:var(--ink);background:#fff;position:relative;overflow:hidden}
+#view,#view canvas{position:absolute;inset:0}
+header,footer{position:absolute;left:8px;right:8px;display:flex;gap:6px;align-items:center}
+header{top:8px;justify-content:space-between;background:var(--card);border-radius:16px;padding:6px 8px 6px 14px;font-weight:800}
+footer{bottom:8px;flex-direction:column}
+button,a.send,input{font:inherit;border:1px solid var(--line);border-radius:30px;background:var(--card);color:var(--ink);padding:8px 14px}
+.hot{background:var(--accent)!important;color:#fff!important;border-color:var(--accent)!important;font-weight:800}
+.strip{display:flex;gap:6px;overflow-x:auto;width:100%}
+.strip button{white-space:nowrap}
+.nav{display:flex;gap:8px;width:100%}
+#next{flex:1}
+#sheet{position:absolute;left:8px;right:8px;top:60px;max-height:45%;overflow:auto;background:var(--card);border-radius:18px;padding:10px 14px}
+[hidden]{display:none!important}
+.row{display:flex;align-items:center;gap:8px;padding:4px 0;border-bottom:1px solid var(--line)}
+.row span{flex:1}
+.row button{width:40px;padding:4px}
+input{width:100%;margin-top:8px}
+a.send{display:block;text-align:center;text-decoration:none;margin-top:8px}
+header,footer button,#sheet{box-shadow:0 6px 20px rgba(17,19,24,.12)}
+.strip button{border-radius:16px;font-weight:800}
+#pay{background:#111318;color:#fff;border-color:#111318}
+// Shop WhatsApp number (country code first, digits only)
+const SHOP_NUMBER="919061435581";
+
+// Each section: [name, colour, [items]]
+// Item format: "emoji Name". Up to 6 items in a section.
+const AISLES=[
+["Vegetables","#3d8b40",["🍅 Tomato 1kg","🧅 Onion 1kg","🥔 Potato 1kg","🥒 Cucumber 1kg"]],
+["Fruits","#e58a1f",["🍌 Banana 1kg","🍎 Apple 1kg","🍊 Orange 1kg","🥭 Mango 1kg"]],
+["Daily needs","#2f6fbd",["🥛 Milk 1L","🍞 Bread","🥚 Eggs 12 pcs","🍚 Rice 5kg"]],
+["Cosmetics","#b8447c",["🧴 Shampoo","🧼 Soap","🪥 Toothbrush","🌸 Attar"]],
+["Ice cream","#1f95a8",["🍦 Vanilla cone","🍨 Ice cream tub","🍧 Ice candy","🍫 Choco bar"]],
+["Toys","#7a52b8",["⚽ Football","🚗 Toy car","🧸 Teddy bear","🪁 Kite"]]
+];
